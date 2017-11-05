@@ -2,4 +2,6 @@
 
 在线课程
 - https://courses.edx.org/courses/course-v1:LinuxFoundationX+LFS171x+3T2017/course/
-- 在线资源，https://www.gitbook.com/book/yeasy/blockchain_guide/details
+
+在线资源
+- 电子书，https://www.gitbook.com/book/yeasy/blockchain_guide/details
